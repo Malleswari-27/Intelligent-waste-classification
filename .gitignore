@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+venv*/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ML dataset and training artifacts
+ml/data/
+ml/artifacts/
+
+# Ignore old model formats, but retain the trained Keras model
+ml/models/*.h5
+
+# Node / React
+node_modules/
+frontend/dist/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
